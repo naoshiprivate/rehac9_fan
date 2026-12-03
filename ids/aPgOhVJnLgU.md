@@ -1,6 +1,6 @@
 ### [＃１【石丸vsカンニング竹山】博多華丸・大吉と同期のカンニング竹山55歳が振り返る波乱万丈の芸人人生【ReHac9Questカンニング竹山】](https://www.youtube.com/watch?v=aPgOhVJnLgU)
 [![](https://img.youtube.com/vi/aPgOhVJnLgU/sddefault.jpg)](https://www.youtube.com/watch?v=aPgOhVJnLgU)
 -   公開日: 2026-11-20
--   視聴数: 328,866
--   **いいね数: 5,473**
+-   視聴数: 331,226
+-   **いいね数: 5,500**
 -   出演者: 
