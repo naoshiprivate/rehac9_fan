@@ -1,6 +1,6 @@
 ### [【石丸伸二vs福岡レジェンド】福岡の女帝 山本カヨがついにReHac9スタジオへ【ReHac9Quest 山本カヨ】](https://www.youtube.com/watch?v=BQD6kaTa61g)
 [![](https://img.youtube.com/vi/BQD6kaTa61g/sddefault.jpg)](https://www.youtube.com/watch?v=BQD6kaTa61g)
 -   公開日: 2026-11-24
--   視聴数: 195,736
--   **いいね数: 4,091**
+-   視聴数: 197,165
+-   **いいね数: 4,107**
 -   出演者: 
