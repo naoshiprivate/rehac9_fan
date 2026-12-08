@@ -1,31 +1,31 @@
+1.  [【石丸伸二vs軍艦島】日本のインフラは限界か？軍艦島から考える人口減少社会【ReHac9Quest デミー博士】](/rehac9_fan/ids/-xxFgA66wR4 "wikilink")
+    -   公開日: 2026-12-08
+    -   視聴数: 57,038
+    -   **いいね数: 2,036**
+    -   出演者: 
+    - [![](https://img.youtube.com/vi/-xxFgA66wR4/hqdefault.jpg)](https://www.youtube.com/watch?v=-xxFgA66wR4)
 1.  [【石丸伸二vs福岡市長】市長最後の日、何を思う？本日退任の高島宗一郎市長と振り返る4期16年の福岡市政【ReHac9SP高島宗一郎 】](/rehac9_fan/ids/CGyCPK90fpk "wikilink")
     -   公開日: 2026-12-06
-    -   視聴数: 267,291
-    -   **いいね数: 7,463**
+    -   視聴数: 294,315
+    -   **いいね数: 7,878**
     -   出演者: 
     - [![](https://img.youtube.com/vi/CGyCPK90fpk/hqdefault.jpg)](https://www.youtube.com/watch?v=CGyCPK90fpk)
 1.  [【ReHac9生配信】11月振り返り！まったり雑談生配信【石丸伸二ReHac9支局長】](/rehac9_fan/ids/UA6IGa6RKlg "wikilink")
     -   公開日: 2026-11-30
-    -   視聴数: 129,164
-    -   **いいね数: 4,173**
+    -   視聴数: 130,260
+    -   **いいね数: 4,183**
     -   出演者: 
     - [![](https://img.youtube.com/vi/UA6IGa6RKlg/hqdefault.jpg)](https://www.youtube.com/watch?v=UA6IGa6RKlg)
 1.  [【ReHac9討論会】佐賀県知事選ネット討論会【石丸伸二vs山口 よしのりvs吉田 ゆかり】](/rehac9_fan/ids/ngyHtOSXfzc "wikilink")
     -   公開日: 2026-11-26
-    -   視聴数: 161,283
-    -   **いいね数: 2,338**
+    -   視聴数: 163,994
+    -   **いいね数: 2,346**
     -   出演者: 
     - [![](https://img.youtube.com/vi/ngyHtOSXfzc/hqdefault.jpg)](https://www.youtube.com/watch?v=ngyHtOSXfzc)
 1.  [#２【石丸vsカンニング竹山】コンビで大ブレイクはわずか１年「あいつがいたから今の俺がいる」【ReHac9Questカンニング竹山】](/rehac9_fan/ids/O0yuOBpCWm4 "wikilink")
     -   公開日: 2026-11-25
-    -   視聴数: 158,554
-    -   **いいね数: 4,648**
+    -   視聴数: 159,777
+    -   **いいね数: 4,661**
     -   出演者: 
     - [![](https://img.youtube.com/vi/O0yuOBpCWm4/hqdefault.jpg)](https://www.youtube.com/watch?v=O0yuOBpCWm4)
-1.  [【石丸伸二vs福岡レジェンド】福岡の女帝 山本カヨがついにReHac9スタジオへ【ReHac9Quest 山本カヨ】](/rehac9_fan/ids/BQD6kaTa61g "wikilink")
-    -   公開日: 2026-11-24
-    -   視聴数: 197,165
-    -   **いいね数: 4,107**
-    -   出演者: 
-    - [![](https://img.youtube.com/vi/BQD6kaTa61g/hqdefault.jpg)](https://www.youtube.com/watch?v=BQD6kaTa61g)
 
