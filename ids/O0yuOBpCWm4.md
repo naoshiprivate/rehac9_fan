@@ -1,6 +1,6 @@
 ### [#２【石丸vsカンニング竹山】コンビで大ブレイクはわずか１年「あいつがいたから今の俺がいる」【ReHac9Questカンニング竹山】](https://www.youtube.com/watch?v=O0yuOBpCWm4)
 [![](https://img.youtube.com/vi/O0yuOBpCWm4/sddefault.jpg)](https://www.youtube.com/watch?v=O0yuOBpCWm4)
 -   公開日: 2026-11-25
--   視聴数: 165,727
--   **いいね数: 4,715**
+-   視聴数: 166,333
+-   **いいね数: 4,722**
 -   出演者: 
